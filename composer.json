@@ -1,0 +1,38 @@
+{
+    "name": "flarum/enhanced-staff-widget",
+    "description": "Enhanced Staff Members Widget with custom icons, manual ordering, grouping and preview",
+    "keywords": [
+        "flarum"
+    ],
+    "type": "flarum-extension",
+    "license": "MIT",
+    "require": {
+        "flarum/core": "^1.2.0",
+        "afrux/forum-widgets-core": "^0.1.0"
+    },
+    "authors": [
+        {
+            "name": "Enhanced Staff Widget",
+            "email": "admin@example.com",
+            "role": "Developer"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "Flarum\\EnhancedStaffWidget\\": "src/"
+        }
+    },
+    "extra": {
+        "flarum-extension": {
+            "title": "Enhanced Staff Widget",
+            "category": "feature",
+            "icon": {
+                "name": "fas fa-users-cog",
+                "color": "#3498db",
+                "backgroundColor": "white"
+            }
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}

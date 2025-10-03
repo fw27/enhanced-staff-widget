@@ -1,0 +1,233 @@
+// Enhanced Staff Widget - Forum Styles
+
+.enhanced-staff-widget {
+  .enhanced-staff-container {
+    padding: 0;
+  }
+
+  .staff-role-group {
+    margin-bottom: 20px;
+    
+    &:last-child {
+      margin-bottom: 0;
+    }
+    
+    .role-title {
+      font-size: 14px;
+      font-weight: 600;
+      margin-bottom: 12px;
+      padding-bottom: 6px;
+      border-bottom: 2px solid @primary-color;
+      color: @primary-color;
+    }
+    
+    .role-members {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      align-items: stretch;
+      justify-content: space-evenly;
+      align-content: flex-end;
+    }
+  }
+
+  .staff-members-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+    align-items: stretch;
+    justify-content: space-evenly;
+    align-content: flex-end;
+  }
+
+  .enhanced-staff-member {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    transition: all 0.2s ease;
+    
+    &:hover {
+      transform: translateY(-1px);
+    }
+    
+    .member-avatar-container {
+      position: relative;
+      
+      .staff-avatar {
+        width: 35px;
+        height: 35px;
+        border-radius: 50%;
+        border: 0px solid transparent;
+        transition: border-color 0.2s ease;
+        object-fit: cover;
+        display: block;
+        
+        &:hover {
+          border-color: @primary-color;
+        }
+      }
+      
+      .custom-icon-overlay {
+        position: absolute;
+        bottom: -2px;
+        right: 0px;
+        background: @primary-color;
+        border-radius: 50%;
+        width: 16px;
+        height: 16px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+        transition: all 0.3s ease;
+        
+        i {
+          font-size: 9px;
+          color: #fff;
+          transition: all 0.3s ease;
+        }
+        
+        &.animated-gradient {
+          // Background and animation are handled by JavaScript
+          // to respect the chosen color
+          
+          i {
+            color: #fff;
+            text-shadow: 0 1px 2px rgba(0,0,0,0.3);
+          }
+        }
+      }
+    }
+    
+    .member-details {
+      text-align: center;
+      
+      .member-username {
+        font-size: 12px;
+        font-weight: 500;
+        color: @text-color;
+        text-decoration: none;
+        max-width: 80px;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+        display: block;
+        
+        &:hover {
+          color: @primary-color;
+          text-decoration: underline;
+        }
+      }
+    }
+  }
+
+  .no-staff {
+    text-align: center;
+    color: @muted-color;
+    font-style: italic;
+    padding: 20px;
+  }
+}
+
+// Responsive adjustments
+@media (max-width: 768px) {
+  .enhanced-staff-widget {
+    .staff-role-group .role-members,
+    .staff-members-list {
+      justify-content: center;
+      gap: 8px;
+    }
+    
+    .enhanced-staff-member {
+      .member-avatar-container .staff-avatar {
+        width: 32px;
+        height: 32px;
+      }
+      
+      .member-details .member-username {
+        font-size: 11px;
+        max-width: 65px;
+      }
+    }
+  }
+}
+
+// Gradient animation keyframes
+@keyframes gradientShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+// Custom icon color classes
+.custom-icon-overlay {
+  &.icon-gold {
+    background: linear-gradient(45deg, #ffd700, #ffed4e) !important;
+  }
+  
+  &.icon-silver {
+    background: linear-gradient(45deg, #c0c0c0, #e8e8e8) !important;
+  }
+  
+  &.icon-bronze {
+    background: linear-gradient(45deg, #cd7f32, #deb887) !important;
+  }
+  
+  &.icon-red {
+    background: linear-gradient(45deg, #ff4757, #ff6b7a) !important;
+  }
+  
+  &.icon-blue {
+    background: linear-gradient(45deg, #3742fa, #5352ed) !important;
+  }
+  
+  &.icon-green {
+    background: linear-gradient(45deg, #2ed573, #7bed9f) !important;
+  }
+  
+  &.icon-purple {
+    background: linear-gradient(45deg, #a55eea, #d63384) !important;
+  }
+}
+
+// Dark theme support using your config variable
+body when (@config-dark-mode = true) {
+  .enhanced-staff-widget {
+    .staff-role-group .role-title {
+      border-bottom-color: @primary-color;
+      color: @primary-color;
+    }
+    
+    .enhanced-staff-member {
+      .member-avatar-container {
+        .staff-avatar:hover {
+          border-color: @primary-color;
+        }
+        
+        .custom-icon-overlay {
+          background: @primary-color;
+          border-color: @body-bg;
+        }
+      }
+      
+      .member-details .member-username {
+        color: @text-color;
+        
+        &:hover {
+          color: @primary-color;
+        }
+      }
+    }
+    
+    .no-staff {
+      color: @muted-color;
+    }
+  }
+}

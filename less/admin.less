@@ -1,0 +1,286 @@
+// Enhanced Staff Widget - Admin Styles
+
+.enhanced-staff-widget-admin {
+  .section {
+    background: #fff;
+    border: 1px solid #e8ecf3;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    color: #242a30;
+  }
+
+  .form-group {
+    margin-bottom: 20px;
+    
+    label {
+      font-weight: 600;
+      margin-bottom: 8px;
+      display: block;
+      color: #242a30;
+      
+      input[type="checkbox"] {
+        margin-right: 8px;
+        transform: scale(1.2);
+      }
+    }
+    
+    .helpText {
+      color: #777;
+      font-size: 12px;
+      margin-top: 5px;
+    }
+  }
+
+  .group-config-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+    padding: 10px;
+    background: #f8f9fa;
+    border: 1px solid #e8ecf3;
+    border-radius: 4px;
+    
+    .order-input {
+      width: 80px;
+    }
+  }
+
+  .icon-config-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+    padding: 15px;
+    background: #f8f9fa;
+    border: 1px solid #e8ecf3;
+    border-radius: 6px;
+    flex-wrap: wrap;
+    
+    .username-input {
+      flex: 2;
+      min-width: 120px;
+    }
+    
+    .icon-input {
+      flex: 2;
+      min-width: 120px;
+    }
+    
+    .color-input {
+      width: 50px;
+      height: 36px;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    
+    .gradient-checkbox {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 12px;
+      white-space: nowrap;
+      
+      input[type="checkbox"] {
+        margin: 0;
+      }
+    }
+  }
+
+  .preview-section {
+    position: sticky;
+    top: 20px;
+    
+    .widget-preview {
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      overflow: hidden;
+      
+      .widget {
+        background: #fff;
+        
+        .widget-header {
+          background: #f8f9fa;
+          padding: 12px 16px;
+          border-bottom: 1px solid #eee;
+          display: flex;
+          align-items: center;
+          gap: 8px;
+          color: #242a30;
+          
+          .widget-title {
+            font-weight: 600;
+          }
+        }
+        
+        .widget-content {
+          padding: 16px;
+          color: #242a30;
+        }
+      }
+    }
+    
+    .preview-placeholder {
+      text-align: center;
+      color: #999;
+      padding: 40px 20px;
+      font-style: italic;
+    }
+  }
+
+  .staff-group {
+    margin-bottom: 20px;
+    
+    .group-title {
+      font-size: 14px;
+      font-weight: 600;
+      margin-bottom: 10px;
+      color: #666;
+      border-bottom: 1px solid #eee;
+      padding-bottom: 4px;
+    }
+    
+    .group-members {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+  }
+
+  .staff-members {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .staff-member-preview {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    
+    .member-avatar {
+      position: relative;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      overflow: hidden;
+      
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+      
+      .custom-icon {
+        position: absolute;
+        bottom: -2px;
+        right: -2px;
+        background: #fff;
+        border: 1px solid #ddd;
+        border-radius: 50%;
+        width: 16px;
+        height: 16px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 10px;
+        box-shadow: 0 1px 3px rgba(0,0,0,0.3);
+        color: #242a30;
+      }
+    }
+    
+    .member-name {
+      font-size: 11px;
+      text-align: center;
+      max-width: 60px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      color: #242a30;
+    }
+  }
+}
+
+// Dark theme support using your config variable
+body when (@config-dark-mode = true) {
+  .enhanced-staff-widget-admin {
+    .section {
+      background: #1a1d23;
+      border-color: #2c3338;
+      color: #fff;
+    }
+    
+    .form-group {
+      label {
+        color: #fff;
+        
+        input[type="checkbox"] {
+          filter: brightness(1.2);
+        }
+      }
+      
+      .helpText {
+        color: #aaa;
+      }
+    }
+    
+    .group-config-item,
+    .icon-config-item {
+      background: #232629;
+      border-color: #2c3338;
+      
+      .color-input {
+        border-color: #2c3338;
+      }
+      
+      .gradient-checkbox {
+        color: #fff;
+      }
+    }
+    
+    .preview-section {
+      .widget-preview {
+        border-color: #2c3338;
+        
+        .widget {
+          background: #1a1d23;
+          
+          .widget-header {
+            background: #232629;
+            border-color: #2c3338;
+            color: #fff;
+          }
+          
+          .widget-content {
+            color: #fff;
+          }
+        }
+      }
+      
+      .preview-placeholder {
+        color: #aaa;
+      }
+    }
+    
+    .staff-group .group-title {
+      color: #aaa;
+      border-color: #2c3338;
+    }
+    
+    .staff-member-preview {
+      .member-avatar .custom-icon {
+        background: #1a1d23;
+        border-color: #2c3338;
+        color: #fff;
+      }
+      
+      .member-name {
+        color: #fff;
+      }
+    }
+  }
+}

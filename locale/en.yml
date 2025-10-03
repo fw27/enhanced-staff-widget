@@ -1,0 +1,35 @@
+enhanced-staff-widget:
+  admin:
+    settings:
+      title: Enhanced Staff Widget Settings
+      widget_title: Widget Title
+      widget_title_help: Custom title for the staff widget
+      group_by_role: Group by Role
+      group_by_role_help: Show staff members grouped by their roles instead of a flat list
+      show_usernames: Show Usernames
+      show_usernames_help: Display usernames below avatars
+      groups_title: Staff Groups Configuration
+      groups_help: Configure which groups to display and their order
+      add_group: Add Group
+      remove_group: Remove
+      preview_title: Widget Preview
+      custom_icons_title: Custom Icons & Styling
+      custom_icons_help: Set custom FontAwesome icons with colors and animations for specific users
+      add_custom_icon: Add Custom Icon
+      username: Username
+      icon_class: Icon Class
+      icon_class_placeholder: fas fa-crown
+      icon_color: Icon Color
+      icon_color_help: Choose a color or gradient for the icon badge
+      enable_gradient_animation: Enable Gradient Animation
+      gradient_animation_help: Add a smooth gradient animation to the icon badge
+      no_groups_selected: No groups selected. Please add at least one group.
+      group_id: Group
+      display_order: Display Order
+      save_settings: Save Settings
+      
+  forum:
+    widget_title: Our Staff
+    role_admins: Administrators
+    role_moderators: Moderators
+    role_custom: Staff
